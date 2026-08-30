@@ -1,123 +1,337 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Visal Portfolio</title>
-  <link rel="stylesheet" href="css/project.css">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon/fonts/remixicon.css">
-</head>
-<body>
-  <div class="container">
-    <header>
-      <!-- <a href="#" class="logo">Portfolio<span>.</span></a> -->
-      <nav class="navbar-nav">
-        <a href="index.html" >Home</a>
-        <a href="about.html" >About</a>
-        <a href="projects.html" class="active">Projects</a>
-        <a href="contact.html" >Contact</a>
-      </nav>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Visal's Projects - Data Analysis, ML, and Full Stack Development"
+    />
+    <title>Projects | Visal Portfolio</title>
+    <link rel="stylesheet" href="css/project.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/remixicon/fonts/remixicon.css"
+    />
+  </head>
+  <body>
+    <header class="navbar-header">
+      <div class="navbar-container">
+        <a href="index.html" class="logo">CHHIN Visal<span class="logo-dot">.</span></a>
+        <nav class="navbar-nav">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="about.html" class="nav-link">About</a>
+          <a href="projects.html" class="nav-link active">Projects</a>
+          <a href="thesis.html" class="nav-link">Thesis</a>
+          <a href="contact.html" class="nav-link">Contact</a>
+        </nav>
+      </div>
     </header>
-  </div>
-  <main>
-    <h1>My Projects</h1>
-    
-    <div class="projects-grid">
-    
-    <div class="project-card">
-      <h2>Analyzing and forecasting tourism in Cambodia</h2>
-      <p>This project that I was finished duration internship at Ministry of Planning. In this project that forecasting duration from 2025 to 2030 for using data that start from 2004 to 2024.</p>
-      <p><strong>Tech:</strong> Python, Excel</p>
-      <p><strong></strong>VS Code</p>
-      <div class="project-links">
-        <a href="report/Final_report_CHHIN_Visal_v2.pdf" download>Download report</a>
-        <a href="report/final_slide_CHHIN_Visal_v2.pdf" download>Slide</a>
-      </div>
 
+    <div class="container">
+    <main>
+      <section class="projects-hero">
+        <h1 class="page-title">My <span class="highlight">Projects</span></h1>
+        <p class="page-subtitle">
+          Showcasing my work across data analysis, machine learning, and web
+          development
+        </p>
+      </section>
+
+      <section class="projects-section">
+        <div class="section-container">
+          <div class="projects-grid">
+            <div class="project-card">
+              <div class="project-badge">Data Analysis</div>
+              <h2>Analyzing and Forecasting Tourism in Cambodia</h2>
+              <p>
+                This internship project at the Ministry of Planning forecasts
+                Cambodia's tourism trends from 2025 to 2030 using historical
+                data from 2004-2024. Comprehensive analysis and predictive
+                modeling using statistical methods.
+              </p>
+              <div class="tech-stack">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">Statistical Analysis</span>
+                <span class="tech-tag">Excel</span>
+                <span class="tech-tag">Data Visualization</span>
+              </div>
+              <div class="project-links">
+                <a
+                  href="report/Final_report_CHHIN_Visal_v2.pdf"
+                  class="project-link"
+                  download
+                >
+                  <i class="ri-file-pdf-line"></i> Report
+                </a>
+                <a
+                  href="report/final_slide_CHHIN_Visal_v2.pdf"
+                  class="project-link"
+                  download
+                >
+                  <i class="ri-presentation-line"></i> Presentation
+                </a>
+              </div>
+            </div>
+
+            <div class="project-card">
+              <div class="project-badge">Machine Learning</div>
+              <h2>Laptop Price Prediction</h2>
+              <p>
+                A machine learning project for predicting laptop prices. This
+                project demonstrates the complete ML lifecycle including data
+                preprocessing, feature engineering, model training, and
+                evaluation with Streamlit deployment.
+              </p>
+              <div class="tech-stack">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">Machine Learning</span>
+                <span class="tech-tag">Streamlit</span>
+                <span class="tech-tag">Scikit-learn</span>
+              </div>
+              <div class="project-links">
+                <a
+                  href="https://github.com/Visallll/laptop_price"
+                  target="_blank"
+                  class="project-link"
+                >
+                  <i class="ri-github-fill"></i> GitHub
+                </a>
+                <a href="report/Laptop_price.pdf" class="project-link" download>
+                  <i class="ri-file-pdf-line"></i> Report
+                </a>
+              </div>
+            </div>
+
+            <div class="project-card">
+              <div class="project-badge">Deep Learning</div>
+              <h2>Disease Diagnosis Predictor</h2>
+              <p>
+                An intelligent system that leverages machine learning to predict
+                potential diseases based on patient data. Features comprehensive
+                EDA, data preprocessing, and multiple ML algorithms with a live
+                Streamlit application.
+              </p>
+              <div class="tech-stack">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">Deep Learning</span>
+                <span class="tech-tag">Streamlit</span>
+                <span class="tech-tag">TensorFlow</span>
+              </div>
+              <div class="project-links">
+                <a
+                  href="https://github.com/Visallll/Disease-Prediction-App"
+                  target="_blank"
+                  class="project-link"
+                >
+                  <i class="ri-github-fill"></i> GitHub
+                </a>
+                <a
+                  href="report/Disease_Diagnosis_Predictor.pdf"
+                  class="project-link"
+                  download
+                >
+                  <i class="ri-file-pdf-line"></i> Report
+                </a>
+                <a
+                  href="https://disease-prediction-app-pvgnphmtxml5fjgzcmre7v.streamlit.app/"
+                  target="_blank"
+                  class="project-link"
+                >
+                  <i class="ri-external-link-line"></i> Live Demo
+                </a>
+              </div>
+            </div>
+
+            <div class="project-card">
+              <div class="project-badge">NLP & ML</div>
+              <h2>Email Spam Detection</h2>
+              <p>
+                A machine learning application that classifies emails as spam or
+                legitimate using NLP techniques, feature extraction, and various
+                classification algorithms for enhanced email filtering accuracy.
+              </p>
+              <div class="tech-stack">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">NLP</span>
+                <span class="tech-tag">Streamlit</span>
+                <span class="tech-tag">Scikit-learn</span>
+              </div>
+              <div class="project-links">
+                <a
+                  href="https://github.com/Visallll/Customer-Behavior"
+                  target="_blank"
+                  class="project-link"
+                >
+                  <i class="ri-github-fill"></i> GitHub
+                </a>
+                <a href="report/mail_spam.pdf" class="project-link" download>
+                  <i class="ri-file-pdf-line"></i> Report
+                </a>
+                <a
+                  href="https://spammail-9gsf6dggjfwudlevhz2nsi.streamlit.app/"
+                  target="_blank"
+                  class="project-link"
+                >
+                  <i class="ri-external-link-line"></i> Live Demo
+                </a>
+              </div>
+            </div>
+
+            <div class="project-card">
+              <div class="project-badge">Full Stack</div>
+              <h2>Gym Management System</h2>
+              <p>
+                A comprehensive full-stack web application designed for modern
+                fitness centers. Features member management, class scheduling,
+                payment processing, and administrative dashboards for
+                streamlined gym operations.
+              </p>
+              <div class="tech-stack">
+                <span class="tech-tag">HTML/CSS</span>
+                <span class="tech-tag">JavaScript</span>
+                <span class="tech-tag">Node.js</span>
+                <span class="tech-tag">Express.js</span>
+              </div>
+              <div class="project-links">
+                <a
+                  href="https://github.com/Visallll/GYM_Management_System"
+                  target="_blank"
+                  class="project-link"
+                >
+                  <i class="ri-github-fill"></i> GitHub
+                </a>
+                <a
+                  href="report/Report-Gym-Management-System.pdf"
+                  class="project-link"
+                  download
+                >
+                  <i class="ri-file-pdf-line"></i> Report
+                </a>
+              </div>
+            </div>
+
+            <div class="project-card">
+              <div class="project-badge">Data Analytics</div>
+              <h2>Customer Behavior Analysis</h2>
+              <p>
+                In-depth analysis of customer preferences, purchase patterns,
+                and engagement metrics. Data-driven insights to improve customer
+                experience and support strategic business decisions for growth.
+              </p>
+              <div class="tech-stack">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">Data Analysis</span>
+                <span class="tech-tag">Excel</span>
+                <span class="tech-tag">Visualization</span>
+              </div>
+              <div class="project-links">
+                <a
+                  href="https://github.com/Visallll/Customer-Behavior"
+                  target="_blank"
+                  class="project-link"
+                >
+                  <i class="ri-github-fill"></i> GitHub
+                </a>
+                <a
+                  href="report/Customer_Behavior_Report.pdf"
+                  class="project-link"
+                  download
+                >
+                  <i class="ri-file-pdf-line"></i> Report
+                </a>
+              </div>
+            </div>
+
+            <div class="project-card">
+              <div class="project-badge">System Design</div>
+              <h2>Schedule Management System</h2>
+              <p>
+                An efficient scheduling system for managing and organizing
+                events, appointments, and resources. Designed to minimize
+                conflicts and optimize time allocation across various
+                operational needs.
+              </p>
+              <div class="tech-stack">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">System Design</span>
+                <span class="tech-tag">Algorithms</span>
+                <span class="tech-tag">Data Structures</span>
+              </div>
+              <div class="project-links">
+                <a
+                  href="report/Schedule System.pdf"
+                  class="project-link"
+                  download
+                >
+                  <i class="ri-file-pdf-line"></i> Report
+                </a>
+              </div>
+            </div>
+
+            <div class="project-card">
+              <div class="project-badge">Business Intelligence</div>
+              <h2>Alcohol Youth Cambodia - Power BI</h2>
+              <p>
+                A comprehensive Power BI dashboard analyzing alcohol consumption
+                trends among Cambodian youth. Provides data-driven insights into
+                social patterns and supports evidence-based policy
+                recommendations.
+              </p>
+              <div class="tech-stack">
+                <span class="tech-tag">Power BI</span>
+                <span class="tech-tag">Data Visualization</span>
+                <span class="tech-tag">Excel</span>
+                <span class="tech-tag">SQL</span>
+              </div>
+              <div class="project-links">
+                <a
+                  href="https://github.com/Visallll/Alcohol_Youth_Cambodia"
+                  target="_blank"
+                  class="project-link"
+                >
+                  <i class="ri-github-fill"></i> GitHub
+                </a>
+                <a
+                  href="report/Group_02_ Alcohol_Youth_Cambodia.pdf"
+                  class="project-link"
+                  download
+                >
+                  <i class="ri-file-pdf-line"></i> Report
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta-section">
+        <div class="section-container">
+          <h2>Want to Know More?</h2>
+          <p>Check out my thesis research and academic work</p>
+          <a href="thesis.html" class="cta-btn">
+            <i class="ri-file-text-line"></i> View My Thesis
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-content">
+        <p>&copy; 2024 CHHIN Visal. All rights reserved.</p>
+        <div class="footer-links">
+          <a href="https://github.com/Visallll" target="_blank">GitHub</a>
+          <a
+            href="https://www.linkedin.com/in/chhin-visal-b69639241/"
+            target="_blank"
+            >LinkedIn</a
+          >
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+    </footer>
     </div>
 
-    <div class="project-card">
-      <h2>Laptop Price Prediciton</h2>
-      <p> This project for people who are looking for purchasing laptops. In this project, we will build a Laptop price prediction project and learn about 
-        the machine learning project lifecycle.</p>
-      <p><strong>Tech:</strong> Python</p>
-      <p><strong>Tools:</strong>VS Code, Streamlit</p>
-      <div class="project-links">
-        <!-- <a href="#" target="_blank">Live Demo</a> -->
-        <a href="https://github.com/Visallll/laptop_price" target="_blank">GitHub</a>
-        <a href="report/Laptop_price.pdf" download>Download Report</a>
-      </div>
-    </div>
-
-    <div class="project-card">
-      <h2>Disease Diagnosis Predictor</h2>
-      <p>The Disease Diagnosis Predictor leverages machine learning to analyze patient data and predict potential diseases. Through Exploratory Data Analysis (EDA), patterns and key health indicators are identified, which enhance model accuracy.</p>
-      <p><strong>Tech:</strong> Python</p>
-      <p><strong>Tools:</strong>VS Code, Streamlit</p>
-      <div class="project-links">
-        <!-- <a href="#" target="_blank">Live Demo</a> -->
-        <a href="https://github.com/Visallll/Disease-Prediction-App" target="_blank">GitHub</a>
-        <a href="report/Disease_Diagnosis_Predictor.pdf" download>Download Report</a>
-        <a href="https://disease-prediction-app-pvgnphmtxml5fjgzcmre7v.streamlit.app/">App</a>
-      </div>
-
-    </div><div class="project-card">
-      <h2>Email Span Detection</h2>
-      <p>Developed a machine learning-based project to classify emails as spam or not spam, using data preprocessing, feature extraction, and classification algorithms to enhance email filtering accuracy.</p>
-      <p><strong>Tech:</strong> Python</p>
-      <p><strong>Tools:</strong>VS Code, Streamlit, github</p>
-      <div class="project-links">
-        <!-- <a href="#" target="_blank">Live Demo</a> -->
-        <a href="https://github.com/Visallll/Customer-Behavior" target="_blank">GitHub</a>
-        <a href="report/mail_spam.pdf" download>Download Report</a>
-        <a href="https://spammail-9gsf6dggjfwudlevhz2nsi.streamlit.app/">App</a>
-      </div>
-    </div>
-
-    <div class="project-card">
-      <h2>Gym Management System</h2>
-      <p>The BigBoss Gym Management System is a comprehensive full-stack web application designed to streamline and digitize the operations of modern fitness centers.</p>
-      <p><strong>Tech:</strong> HTML, CSS, JavaScript, java, Node.js, express.js</p>
-      <p><strong>Tools:</strong>VS Code, Git, Postman</p>
-      <div class="project-links">
-        <!-- <a href="#" target="_blank">Live Demo</a>  -->
-        <a href="https://github.com/Visallll/GYM_Management_System" target="_blank">GitHub</a>
-        <a href="report/Report-Gym-Management-System.pdf" download>Download Report</a>
-      </div>
-    </div>
-    <div class="project-card">
-      <h2> Customer Behavior</h2>
-      <p>Customer behavior analysis to uncover insights on preferences, purchase patterns, and engagement, supporting data-driven strategies to improve customer experience and boost business performance.</p>
-      <p><strong>Tech:</strong> Python, Excel</p>
-      <p><strong>Tools:</strong>VS Code, Git</p>
-      <div class="project-links">
-        <a href="https://github.com/Visallll/Customer-Behavior"target="_blank">GitHub</a>
-        <a href="report/Customer_Behavior_Report.pdf" download>Download Rpeort</a>
-      </div>
-    </div>
-
-    <div class="project-card">
-      <h2> Schedule System</h2>
-      <p>Customer behavior analysis to uncover insights on preferences, purchase patterns, and engagement, supporting data-driven strategies to improve customer experience and boost business performance.</p>
-      <p><strong>Tech:</strong> Python, Excel</p>
-      <p><strong>Tools:</strong>VS Code, Git</p>
-      <div class="project-links">
-        <!-- <a href="https://github.com/Visallll/Customer-Behavior"target="_blank">GitHub</a> -->
-        <a href="report/Schedule System.pdf" download>Download Rpeort</a>
-
-      </div>
-    </div>
-    <div class="project-card">
-        <h2>Alcohol Youth Cambodia PBi</h2>
-        <p> Alcohol consumption among youth in Cambodia has become a rising concern, especially as alcohol becomes
-           more accessible and socially accepted.</p>
-        <p><strong>Tech:</strong> Power BI</p>
-        <p><strong>Tools:</strong> Power BI, Excel</p>
-        <div class="project-links">
-          <a href="https://github.com/Visallll/Alcohol_Youth_Cambodia" target="_blank">GitHub</a>
-          <a href="report/Group_02_ Alcohol_Youth_Cambodia.pdf" download>Download Report</a>
-    </div>
-
-  </main>
-</body>
+    <script src="js/main.js"></script>
+  </body>
 </html>
